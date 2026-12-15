@@ -1,0 +1,28 @@
+{
+ "g_eff": 2.46734287270342,
+ "k": 1.0887395129510273,
+ "n_train_samples": 16328,
+ "gravity_dir_cam": {
+  "s01": [
+   -0.08263,
+   0.92362,
+   -0.3743
+  ],
+  "t30": [
+   -0.12385,
+   0.87265,
+   -0.47238
+  ],
+  "s02": [
+   -0.08092,
+   0.93107,
+   -0.35576
+  ],
+  "s03": [
+   -0.08516,
+   0.92894,
+   -0.36031
+  ]
+ },
+ "note": "a = g_eff*down - k*|v|*v (world frame, metres, seconds). Fitted on train tosses, Savitzky-Golay window 15. Balloon centre = surface median + 0.085 m."
+}

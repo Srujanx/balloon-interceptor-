@@ -1,0 +1,13 @@
+[Unit]
+Description=Turret safety controller
+After=multi-user.target
+
+[Service]
+User=srujan
+WorkingDirectory=/home/srujan
+ExecStart=/home/srujan/turret-env/bin/python /home/srujan/turret_ctrl.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
